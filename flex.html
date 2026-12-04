@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        height: 100vh;
+        padding: 20px;
+    }
+    .container>div{
+       flex:1;
+       margin:10px;
+    }
+    .item {
+        background-color: #f5d9d9;
+        color: #333;
+        padding: 20px;
+        border-radius: 5px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        display:flex;
+        flex-direction:column;
+        width: 100px;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="item">Item 1
+            <img src="https://via.placeholder.com/100" alt="Placeholder Image">
+            <p>hello this is item 1</p>
+        </div>
+        <div class="item">Item 2
+            <img src="https://via.placeholder.com/100" alt="Placeholder Image">
+            <p>hello this is item 2</p>
+        </div>
+        <div class="item">Item 3
+            <img src="https://via.placeholder.com/100" alt="Placeholder Image">
+            <p>hello this is item 3</p>
+        </div>
+        <div class="item">Item 4
+            <img src="https://via.placeholder.com/100" alt="Placeholder Image">
+            <p>hello this is item 4</p>
+        </div>
+
+    </div>
+</body>
+</html>
